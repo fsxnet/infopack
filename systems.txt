@@ -296,7 +296,7 @@ NET 4 (21:4/xxx) HPT (BinkP)
 131 The Wrong Number 2      Al DeRosa          wn2.duckdns.org
 134 Moes Tavern BBS         Mike Powell        moetiki.ddns.net
 136 Total Lost BBS          Dennis Eklund      bbs.deek.se
-137 8-Bit Boyz BBS          Shane O'Neill      8bitboyz.bbs.io:6502
+137 8-Bit Boyz BBS          Shane O'Neill      bbs.8bitboyz.com:6502
 138 CIA Amiga BBS           Tim Grooms         ciaamigabbs.dynu.net:6400
 141 ConstructiveChaos BBS   Craig Hendricks    conchaos.synchro.net
 142 Off the Wall BBS        Robert Stinnett    offthewall.dmxrob.net 
